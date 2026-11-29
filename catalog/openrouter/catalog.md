@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 - **Provider**: openrouter
 - **Total Models**: 1137
-- **Last Updated**: 2026-11-28
+- **Last Updated**: 2026-11-29
 
 ## Models
 
@@ -8543,50 +8543,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### MoonshotAI: Kimi K2 0711
-
-**Model ID**: `moonshotai/kimi-k2`  
-**Family**: moonshotai
-#### Specifications
-
-- **Context Window**: 131,072 tokens
-
-
-- **Max Output Tokens**: 98,304 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.57
-
-
-- **Standard Output**: $2.3
-
-
-
-
-
-
-
----
-
-
 ### MoonshotAI: Kimi K2 0905
 
 **Model ID**: `moonshotai/kimi-k2-0905`  
@@ -8881,10 +8837,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.2403
+- **Standard Input**: $0.253
 
 
-- **Standard Output**: $8.4023
+- **Standard Output**: $8.8
 
 
 
@@ -9388,7 +9344,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 16,384 tokens
+- **Max Output Tokens**: 235,929 tokens
 
 
 #### Modalities
@@ -9412,7 +9368,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.5
 
 
-- **Standard Output**: $2.2
+- **Standard Output**: $2.15
 
 
 
@@ -9541,7 +9497,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.05
+- **Standard Input**: $0.07
 
 
 - **Standard Output**: $0.2
@@ -14446,7 +14402,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 131,072 tokens
 
 
-- **Max Output Tokens**: 117,964 tokens
+- **Max Output Tokens**: 65,536 tokens
 
 
 #### Modalities
@@ -14467,10 +14423,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.03
+- **Standard Input**: $0.075
 
 
-- **Standard Output**: $0.13
+- **Standard Output**: $0.3
 
 
 
@@ -40567,6 +40523,56 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
+
+
+
+
+
+
+
+---
+
+
+### moonshotai/kimi-k2
+
+**Model ID**: `moonshotai/kimi-k2`  
+**Family**: moonshotai/kimi-k2
+#### Specifications
+
+- **Context Window**: 131,072 tokens
+
+
+- **Max Output Tokens**: 131,072 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.5700000000000001
+
+
+- **Standard Output**: $2.3
 
 
 
