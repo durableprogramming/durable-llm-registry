@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1142
-- **Last Updated**: 2026-12-01
+- **Total Models**: 1143
+- **Last Updated**: 2026-12-02
 
 ## Models
 
@@ -267,6 +267,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $1.6
+
+
+
+
+
+
+
+---
+
+
+### Amazon Ergo
+
+**Model ID**: `amazon/ergo-1.0`  
+**Family**: amazon
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 131,072 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $3.0
 
 
 
@@ -2770,7 +2814,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.0999
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $4.4
 
 
 
@@ -3054,7 +3098,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 393,216 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -3075,10 +3119,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.09
+- **Standard Input**: $0.12
 
 
-- **Standard Output**: $0.18
+- **Standard Output**: $0.17
 
 
 
@@ -3703,50 +3747,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Google: Gemini 2.5 Flash
-
-**Model ID**: `google/gemini-2.5-flash`  
-**Family**: google
-#### Specifications
-
-- **Context Window**: 1,048,576 tokens
-
-
-- **Max Output Tokens**: 65,535 tokens
-
-
-#### Modalities
-
-
-- **Input**: file, image, text, audio, video
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.3
-
-
-- **Standard Output**: $2.5
-
-
-
-
-
-
-
----
-
-
 ### Google: Gemini 2.5 Flash Lite
 
 **Model ID**: `google/gemini-2.5-flash-lite`  
@@ -3781,50 +3781,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.4
-
-
-
-
-
-
-
----
-
-
-### Google: Gemini 2.5 Pro
-
-**Model ID**: `google/gemini-2.5-pro`  
-**Family**: google
-#### Specifications
-
-- **Context Window**: 1,048,576 tokens
-
-
-- **Max Output Tokens**: 65,536 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image, file, audio, video
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.25
-
-
-- **Standard Output**: $10.0
 
 
 
@@ -4701,10 +4657,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $20.0
 
 
 
@@ -4745,10 +4701,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $1.0
+- **Standard Input**: $2.0
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $10.0
 
 
 
@@ -4789,10 +4745,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $20.0
 
 
 
@@ -4833,10 +4789,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $1.0
+- **Standard Input**: $2.0
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $10.0
 
 
 
@@ -5053,10 +5009,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $20.0
 
 
 
@@ -5317,10 +5273,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $20.0
 
 
 
@@ -5537,10 +5493,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0765
+- **Standard Input**: $0.09
 
 
-- **Standard Output**: $0.255
+- **Standard Output**: $0.3
 
 
 
@@ -6836,7 +6792,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 131,072 tokens
 
 
-- **Max Output Tokens**: 16,384 tokens
+- **Max Output Tokens**: 117,964 tokens
 
 
 #### Modalities
@@ -6857,10 +6813,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.3
+- **Standard Input**: $0.25
 
 
-- **Standard Output**: $1.2
+- **Standard Output**: $1.1
 
 
 
@@ -9476,7 +9432,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 235,929 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -9497,10 +9453,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.07
+- **Standard Input**: $0.05
 
 
-- **Standard Output**: $0.2
+- **Standard Output**: $0.16
 
 
 
@@ -10213,50 +10169,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### OpenAI: GPT-4 Turbo (batch)
-
-**Model ID**: `openai/gpt-4-turbo:batch`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $5.0
-
-
-- **Standard Output**: $15.0
-
-
-
-
-
-
-
----
-
-
 ### OpenAI: GPT-4.1
 
 **Model ID**: `openai/gpt-4.1`  
@@ -10467,50 +10379,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.4
-
-
-
-
-
-
-
----
-
-
-### OpenAI: GPT-4.1 Nano (batch)
-
-**Model ID**: `openai/gpt-4.1-nano:batch`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 1,047,576 tokens
-
-
-- **Max Output Tokens**: 32,768 tokens
-
-
-#### Modalities
-
-
-- **Input**: image, text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.05
-
-
-- **Standard Output**: $0.2
 
 
 
@@ -10995,50 +10863,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $10.0
-
-
-
-
-
-
-
----
-
-
-### OpenAI: GPT-5 Image Mini
-
-**Model ID**: `openai/gpt-5-image-mini`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 400,000 tokens
-
-
-- **Max Output Tokens**: 128,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: file, image, text
-
-
-- **Output**: image, text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $2.5
-
-
-- **Standard Output**: $2.0
 
 
 
@@ -12619,10 +12443,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $4.0
+- **Standard Input**: $5.0
 
 
-- **Standard Output**: $20.0
+- **Standard Output**: $30.0
 
 
 
@@ -12663,10 +12487,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $2.5
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $15.0
 
 
 
@@ -12707,10 +12531,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $4.0
+- **Standard Input**: $5.0
 
 
-- **Standard Output**: $20.0
+- **Standard Output**: $30.0
 
 
 
@@ -12751,10 +12575,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $2.0
+- **Standard Input**: $2.5
 
 
-- **Standard Output**: $10.0
+- **Standard Output**: $15.0
 
 
 
@@ -14203,10 +14027,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.05
+- **Standard Input**: $0.03
 
 
-- **Standard Output**: $0.25
+- **Standard Output**: $0.187
 
 
 
@@ -14291,10 +14115,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.075
+- **Standard Input**: $0.17
 
 
-- **Standard Output**: $0.3
+- **Standard Output**: $0.36
 
 
 
@@ -14379,10 +14203,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.075
+- **Standard Input**: $0.17
 
 
-- **Standard Output**: $0.3
+- **Standard Output**: $0.36
 
 
 
@@ -14481,50 +14305,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### OpenAI: o3 Mini (batch)
-
-**Model ID**: `openai/o3-mini:batch`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 200,000 tokens
-
-
-- **Max Output Tokens**: 100,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.55
-
-
-- **Standard Output**: $2.2
-
-
-
-
-
-
-
----
-
-
 ### OpenAI: o3 Pro
 
 **Model ID**: `openai/o3-pro`  
@@ -14559,50 +14339,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $80.0
-
-
-
-
-
-
-
----
-
-
-### OpenAI: o4 Mini (batch)
-
-**Model ID**: `openai/o4-mini:batch`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 200,000 tokens
-
-
-- **Max Output Tokens**: 100,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: image, text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.55
-
-
-- **Standard Output**: $2.2
 
 
 
@@ -14775,50 +14511,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.5
-
-
-
-
-
-
-
----
-
-
-### Particle AI: Particle-1 (free)
-
-**Model ID**: `particle-ai/particle-1:free`  
-**Family**: particle-ai
-#### Specifications
-
-- **Context Window**: 1,048,576 tokens
-
-
-- **Max Output Tokens**: 943,718 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.0
-
-
-- **Standard Output**: $0.0
 
 
 
@@ -16267,10 +15959,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.085
+- **Standard Input**: $0.083
 
 
-- **Standard Output**: $0.125
+- **Standard Output**: $0.122
 
 
 
@@ -16334,7 +16026,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 81,920 tokens
+- **Max Output Tokens**: 65,536 tokens
 
 
 #### Modalities
@@ -16355,10 +16047,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.32
+- **Standard Input**: $0.25
 
 
-- **Standard Output**: $3.2
+- **Standard Output**: $2.0
 
 
 
@@ -16378,7 +16070,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 235,929 tokens
+- **Max Output Tokens**: 65,536 tokens
 
 
 #### Modalities
@@ -16399,10 +16091,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.1
+- **Standard Input**: $0.12
 
 
-- **Standard Output**: $0.89
+- **Standard Output**: $0.9
 
 
 
@@ -17689,50 +17381,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Sao10K: Llama 3.1 Euryale 70B v2.2
-
-**Model ID**: `sao10k/l3.1-euryale-70b`  
-**Family**: sao10k
-#### Specifications
-
-- **Context Window**: 131,072 tokens
-
-
-- **Max Output Tokens**: 16,384 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.85
-
-
-- **Standard Output**: $0.85
-
-
-
-
-
-
-
----
-
-
 ### ScaleDown: Extract
 
 **Model ID**: `scaledown/extract`  
@@ -17808,6 +17456,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Input**: $0.04
+
+
+- **Standard Output**: $0.0
+
+
+
+
+
+
+
+---
+
+
+### ScaleDown: Toolcall (free)
+
+**Model ID**: `scaledown/toolcall:free`  
+**Family**: scaledown
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 900,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
 
 
 - **Standard Output**: $0.0
@@ -19141,7 +18833,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Upstage: Solar Mini 4.5 (Preview)
+### Upstage: Solar Mini 4.5
 
 **Model ID**: `upstage/solar-mini-4-5`  
 **Family**: upstage
@@ -19435,10 +19127,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.5
+- **Standard Input**: $0.25
 
 
-- **Standard Output**: $1.0
+- **Standard Output**: $0.5
 
 
 
@@ -20118,7 +19810,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -20139,10 +19831,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0356
+- **Standard Input**: $0.15
 
 
-- **Standard Output**: $0.0815
+- **Standard Output**: $0.5
 
 
 
@@ -20329,6 +20021,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Z.ai: GLM 5.4
+
+**Model ID**: `z-ai/glm-5.4`  
+**Family**: z-ai
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $4.4
+
+
+
+
+
+
+
+---
+
+
 ### Z.ai: GLM 5V Turbo
 
 **Model ID**: `z-ai/glm-5v-turbo`  
@@ -20432,7 +20168,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 #### Modalities
 
 
-- **Input**: text
+- **Input**: text, image, video
 
 
 - **Output**: text
@@ -20447,10 +20183,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0698
+- **Standard Input**: $0.4
 
 
-- **Standard Output**: $1.32
+- **Standard Output**: $2.464
 
 
 
@@ -29429,6 +29165,69 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### google/gemini-2.5-flash
+
+**Model ID**: `google/gemini-2.5-flash`  
+**Family**: google/gemini-2.5-flash
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 65,535 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, audio, video, pdf
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $2.5
+
+
+
+
+- **Cached Input**: $0.0833
+
+
+- **Cached Output**: $0.03
+
+
+
+
+
+
+---
+
+
 ### google/gemini-2.5-flash-lite-preview-09-2025
 
 **Model ID**: `google/gemini-2.5-flash-lite-preview-09-2025`  
@@ -29605,6 +29404,69 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.03
+
+
+
+
+
+
+---
+
+
+### google/gemini-2.5-pro
+
+**Model ID**: `google/gemini-2.5-pro`  
+**Family**: google/gemini-2.5-pro
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, pdf, audio, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.25
+
+
+- **Standard Output**: $10.0
+
+
+
+
+- **Cached Input**: $0.375
+
+
+- **Cached Output**: $0.125
 
 
 
@@ -32697,50 +32559,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $1.0
-
-
-
-
-
-
-
----
-
-
-### inclusionAI: Ling 3.2 Flash
-
-**Model ID**: `inclusionai/ling-3.2-flash`  
-**Family**: inclusionai
-#### Specifications
-
-- **Context Window**: 1,048,576 tokens
-
-
-- **Max Output Tokens**: 262,144 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.3
-
-
-- **Standard Output**: $0.9
 
 
 
@@ -43750,6 +43568,60 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### openai/gpt-4-turbo:batch
+
+**Model ID**: `openai/gpt-4-turbo:batch`  
+**Family**: openai/gpt-4-turbo:batch
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $5.0
+
+
+- **Standard Output**: $15.0
+
+
+
+
+
+
+
+---
+
+
 ### openai/gpt-4.1-2025-04-14
 
 **Model ID**: `openai/gpt-4.1-2025-04-14`  
@@ -43920,6 +43792,67 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.024999999999999998
+
+
+
+
+
+
+---
+
+
+### openai/gpt-4.1-nano:batch
+
+**Model ID**: `openai/gpt-4.1-nano:batch`  
+**Family**: openai/gpt-4.1-nano:batch
+#### Specifications
+
+- **Context Window**: 1,047,576 tokens
+
+
+- **Max Output Tokens**: 32,768 tokens
+
+
+#### Modalities
+
+
+- **Input**: image, text, pdf
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.049999999999999996
+
+
+- **Standard Output**: $0.19999999999999998
+
+
+
+
+
+- **Cached Output**: $0.012499999999999999
 
 
 
@@ -44299,6 +44232,65 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.0625
+
+
+
+
+
+
+---
+
+
+### openai/gpt-5-image-mini
+
+**Model ID**: `openai/gpt-5-image-mini`  
+**Family**: openai/gpt-5-image-mini
+#### Specifications
+
+- **Context Window**: 400,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: image, pdf, text
+
+
+- **Output**: image, text
+
+
+#### Capabilities
+
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.5
+
+
+- **Standard Output**: $2.0
+
+
+
+
+
+- **Cached Output**: $0.25
 
 
 
@@ -45203,6 +45195,67 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### openai/o3-mini:batch
+
+**Model ID**: `openai/o3-mini:batch`  
+**Family**: openai/o3-mini:batch
+#### Specifications
+
+- **Context Window**: 200,000 tokens
+
+
+- **Max Output Tokens**: 100,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, pdf
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.55
+
+
+- **Standard Output**: $2.2
+
+
+
+
+
+- **Cached Output**: $0.275
+
+
+
+
+
+
+---
+
+
 ### openai/o3-pro:batch
 
 **Model ID**: `openai/o3-pro:batch`  
@@ -45442,6 +45495,67 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 **Model ID**: `openai/o4-mini-high:batch`  
 **Family**: openai/o4-mini-high:batch
+#### Specifications
+
+- **Context Window**: 200,000 tokens
+
+
+- **Max Output Tokens**: 100,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: image, text, pdf
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.55
+
+
+- **Standard Output**: $2.2
+
+
+
+
+
+- **Cached Output**: $0.1375
+
+
+
+
+
+
+---
+
+
+### openai/o4-mini:batch
+
+**Model ID**: `openai/o4-mini:batch`  
+**Family**: openai/o4-mini:batch
 #### Specifications
 
 - **Context Window**: 200,000 tokens
@@ -50783,6 +50897,58 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $3.0
+
+
+
+
+
+
+
+---
+
+
+### sao10k/l3.1-euryale-70b
+
+**Model ID**: `sao10k/l3.1-euryale-70b`  
+**Family**: sao10k/l3.1-euryale-70b
+#### Specifications
+
+- **Context Window**: 131,072 tokens
+
+
+- **Max Output Tokens**: 16,384 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Tool choice
+
+- Json output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.85
+
+
+- **Standard Output**: $0.85
 
 
 
