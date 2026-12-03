@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 - **Provider**: opencode-zen
 - **Total Models**: 104
-- **Last Updated**: 2026-12-02
+- **Last Updated**: 2026-12-03
 
 ## Models
 

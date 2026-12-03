@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1143
-- **Last Updated**: 2026-12-02
+- **Total Models**: 1150
+- **Last Updated**: 2026-12-03
 
 ## Models
 
@@ -2781,6 +2781,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### DeepSeek: DeepSeek Flash Latest (TEE)
+
+**Model ID**: `~deepseek/deepseek-flash-latest:tee`  
+**Family**: ~deepseek
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.2
+
+
+
+
+
+
+
+---
+
+
 ### DeepSeek: DeepSeek Pro Latest
 
 **Model ID**: `~deepseek/deepseek-pro-latest`  
@@ -2811,7 +2855,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0999
+- **Standard Input**: $0.133
 
 
 - **Standard Output**: $4.4
@@ -3098,7 +3142,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 393,216 tokens
 
 
 #### Modalities
@@ -3119,10 +3163,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.12
+- **Standard Input**: $0.09
 
 
-- **Standard Output**: $0.17
+- **Standard Output**: $0.18
 
 
 
@@ -3163,7 +3207,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0456
+- **Standard Input**: $0.045
 
 
 - **Standard Output**: $0.27
@@ -3230,7 +3274,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 131,072 tokens
 
 
 #### Modalities
@@ -3251,10 +3295,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0456
+- **Standard Input**: $0.04488
 
 
-- **Standard Output**: $0.27
+- **Standard Output**: $0.13464
 
 
 
@@ -3339,10 +3383,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.888188
+- **Standard Input**: $0.81641
 
 
-- **Standard Output**: $1.5082
+- **Standard Output**: $1.544
 
 
 
@@ -3362,7 +3406,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 393,216 tokens
 
 
 #### Modalities
@@ -3383,10 +3427,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.111
+- **Standard Input**: $0.133
 
 
-- **Standard Output**: $4.3
+- **Standard Output**: $4.4
 
 
 
@@ -3427,10 +3471,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.051
+- **Standard Input**: $0.0505
 
 
-- **Standard Output**: $0.567
+- **Standard Output**: $0.48
 
 
 
@@ -3529,6 +3573,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)
+
+**Model ID**: `deepseek/deepseek-v4.1-flash-1017:tee`  
+**Family**: deepseek
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.2
+
+
+
+
+
+
+
+---
+
+
 ### DeepSeek: DeepSeek V4.1 Flash 1017 (batch)
 
 **Model ID**: `deepseek/deepseek-v4.1-flash-1017:batch`  
@@ -3582,7 +3670,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 163,840 tokens
 
 
-- **Max Output Tokens**: 147,456 tokens
+- **Max Output Tokens**: 32,768 tokens
 
 
 #### Modalities
@@ -3606,7 +3694,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.5
 
 
-- **Standard Output**: $2.18
+- **Standard Output**: $2.15
 
 
 
@@ -6748,7 +6836,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 524,288 tokens
 
 
 #### Modalities
@@ -7429,10 +7517,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.15
+- **Standard Input**: $0.075
 
 
-- **Standard Output**: $0.6
+- **Standard Output**: $0.3
 
 
 
@@ -8499,50 +8587,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### MoonshotAI: Kimi K2 0905
-
-**Model ID**: `moonshotai/kimi-k2-0905`  
-**Family**: moonshotai
-#### Specifications
-
-- **Context Window**: 262,144 tokens
-
-
-- **Max Output Tokens**: 98,304 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.6
-
-
-- **Standard Output**: $2.5
-
-
-
-
-
-
-
----
-
-
 ### MoonshotAI: Kimi K2.5
 
 **Model ID**: `moonshotai/kimi-k2.5`  
@@ -8552,7 +8596,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 235,929 tokens
 
 
 #### Modalities
@@ -8573,10 +8617,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.6
+- **Standard Input**: $0.5
 
 
-- **Standard Output**: $3.0
+- **Standard Output**: $2.5
 
 
 
@@ -9432,7 +9476,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 32,768 tokens
 
 
 #### Modalities
@@ -9453,7 +9497,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.05
+- **Standard Input**: $0.06
 
 
 - **Standard Output**: $0.16
@@ -14521,6 +14565,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Particle AI: Particle-1 (free)
+
+**Model ID**: `particle-ai/particle-1:free`  
+**Family**: particle-ai
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
+
+
+- **Standard Output**: $0.0
+
+
+
+
+
+
+
+---
+
+
 ### Perceptron: Perceptron Mk1
 
 **Model ID**: `perceptron/perceptron-mk1`  
@@ -16091,10 +16179,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.12
+- **Standard Input**: $0.114
 
 
-- **Standard Output**: $0.9
+- **Standard Output**: $0.856
 
 
 
@@ -16853,10 +16941,54 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Recursive: Flint (free)
+### Recursive: Flint 1.1 (free)
 
-**Model ID**: `recursive/flint-v1.0:free`  
+**Model ID**: `recursive/flint-v1.1:free`  
 **Family**: recursive
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 235,929 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
+
+
+- **Standard Output**: $0.0
+
+
+
+
+
+
+
+---
+
+
+### Recursive: Flint Latest (free)
+
+**Model ID**: `~recursive/flint-latest:free`  
+**Family**: ~recursive
 #### Specifications
 
 - **Context Window**: 262,144 tokens
@@ -16906,7 +17038,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -16927,7 +17059,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.25
+- **Standard Input**: $0.3
 
 
 - **Standard Output**: $1.0
@@ -17997,94 +18129,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### StepFun: Step 5 Preview
-
-**Model ID**: `stepfun/step-5-preview`  
-**Family**: stepfun
-#### Specifications
-
-- **Context Window**: 262,144 tokens
-
-
-- **Max Output Tokens**: 32,768 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image, video
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $2.7
-
-
-
-
-
-
-
----
-
-
-### TNG: DeepSeek R1T2 Chimera
-
-**Model ID**: `tngtech/deepseek-r1t2-chimera`  
-**Family**: tngtech
-#### Specifications
-
-- **Context Window**: 131,072 tokens
-
-
-- **Max Output Tokens**: 32,768 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $2.625
-
-
-
-
-
-
-
----
-
-
 ### Tencent: Hy-MT2-1.8B
 
 **Model ID**: `tencent/hy-mt2-1.8b`  
@@ -18789,50 +18833,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Upstage: Solar Mini 4
-
-**Model ID**: `upstage/solar-mini4`  
-**Family**: upstage
-#### Specifications
-
-- **Context Window**: 524,288 tokens
-
-
-- **Max Output Tokens**: 131,072 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.05
-
-
-- **Standard Output**: $0.2
-
-
-
-
-
-
-
----
-
-
 ### Upstage: Solar Mini 4.5
 
 **Model ID**: `upstage/solar-mini-4-5`  
@@ -19455,7 +19455,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 **Family**: z-ai
 #### Specifications
 
-- **Context Window**: 204,800 tokens
+- **Context Window**: 202,752 tokens
 
 
 - **Max Output Tokens**: 131,072 tokens
@@ -19743,7 +19743,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0699
+- **Standard Input**: $0.0697
 
 
 - **Standard Output**: $1.4
@@ -19832,6 +19832,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Input**: $0.15
+
+
+- **Standard Output**: $0.5
+
+
+
+
+
+
+
+---
+
+
+### Z.ai: GLM 5.3 Flash (TEE)
+
+**Model ID**: `z-ai/glm-5.3-flash:tee`  
+**Family**: z-ai
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.08
 
 
 - **Standard Output**: $0.5
@@ -20153,16 +20197,16 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Z.ai: GLM Latest
+### Z.ai: GLM Flash Latest (TEE)
 
-**Model ID**: `~z-ai/glm-latest`  
+**Model ID**: `~z-ai/glm-flash-latest:tee`  
 **Family**: ~z-ai
 #### Specifications
 
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -20183,10 +20227,54 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.4
+- **Standard Input**: $0.08
 
 
-- **Standard Output**: $2.464
+- **Standard Output**: $0.5
+
+
+
+
+
+
+
+---
+
+
+### Z.ai: GLM Latest
+
+**Model ID**: `~z-ai/glm-latest`  
+**Family**: ~z-ai
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.7
+
+
+- **Standard Output**: $2.2
 
 
 
@@ -40475,6 +40563,63 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### moonshotai/kimi-k2-0905
+
+**Model ID**: `moonshotai/kimi-k2-0905`  
+**Family**: moonshotai/kimi-k2-0905
+#### Specifications
+
+- **Context Window**: 131,072 tokens
+
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.39999999999999997
+
+
+- **Standard Output**: $2.0
+
+
+
+
+
+- **Cached Output**: $0.15
+
+
+
+
+
+
+---
+
+
 ### moonshotai/kimi-k2-0905:exacto
 
 **Model ID**: `moonshotai/kimi-k2-0905:exacto`  
@@ -50355,6 +50500,60 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### recursive/flint-v1.0:free
+
+**Model ID**: `recursive/flint-v1.0:free`  
+**Family**: recursive/flint-v1.0:free
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 235,929 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
+
+
+- **Standard Output**: $0.0
+
+
+
+
+
+
+
+---
+
+
 ### reka-flash-3
 
 **Model ID**: `reka-flash-3`  
@@ -51753,6 +51952,65 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### stepfun/step-5-preview
+
+**Model ID**: `stepfun/step-5-preview`  
+**Family**: stepfun/step-5-preview
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 64,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $2.7
+
+
+
+
+
+- **Cached Output**: $0.049999999999999996
+
+
+
+
+
+
+---
+
+
 ### switchpoint/router
 
 **Model ID**: `switchpoint/router`  
@@ -52150,6 +52408,67 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 - **Standard Output**: $0.0
 
+
+
+
+
+
+
+---
+
+
+### tngtech/deepseek-r1t2-chimera
+
+**Model ID**: `tngtech/deepseek-r1t2-chimera`  
+**Family**: tngtech/deepseek-r1t2-chimera
+#### Specifications
+
+- **Context Window**: 163,840 tokens
+
+
+- **Max Output Tokens**: 163,840 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.1
+
+
+
+
+
+- **Cached Output**: $0.15
 
 
 
@@ -52742,6 +53061,71 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.049999999999999996
+
+
+
+
+
+
+---
+
+
+### upstage/solar-mini4
+
+**Model ID**: `upstage/solar-mini4`  
+**Family**: upstage/solar-mini4
+#### Specifications
+
+- **Context Window**: 524,288 tokens
+
+
+- **Max Output Tokens**: 131,072 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Parallel function calling
+
+- Prompt caching
+
+- Structured output
+
+- System messages
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.049999999999999996
+
+
+- **Standard Output**: $0.19999999999999998
+
+
+
+
+
+- **Cached Output**: $0.005
 
 
 
