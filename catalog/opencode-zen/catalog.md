@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 104
-- **Last Updated**: 2026-12-03
+- **Total Models**: 105
+- **Last Updated**: 2026-12-04
 
 ## Models
 
@@ -3278,18 +3278,18 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ##### Text Tokens
 
 
-- **Standard Input**: $1.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $20.0
 
 
 
 
-- **Cached Input**: $1.25
+- **Cached Input**: $5.0
 
 
-- **Cached Output**: $0.5
+- **Cached Output**: $0.2
 
 
 
@@ -3333,18 +3333,18 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ##### Text Tokens
 
 
-- **Standard Input**: $1.0
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $20.0
 
 
 
 
-- **Cached Input**: $1.25
+- **Cached Input**: $5.0
 
 
-- **Cached Output**: $0.5
+- **Cached Output**: $0.2
 
 
 
@@ -5414,6 +5414,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 - **Standard Output**: $0.0
 
+
+
+
+
+
+
+---
+
+
+### SubQ Savant 1.4 Free
+
+**Model ID**: `subq-savant-1.4-free`  
+**Family**: subq
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
 
 
 
