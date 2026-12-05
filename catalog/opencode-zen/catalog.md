@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 105
-- **Last Updated**: 2026-12-04
+- **Total Models**: 106
+- **Last Updated**: 2026-12-05
 
 ## Models
 
@@ -5482,6 +5482,54 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 **Model ID**: `tidepool-alpha-free`  
 **Family**: tidepool
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
+
+
+- **Standard Output**: $0.0
+
+
+
+
+
+
+
+---
+
+
+### Tinsel Alpha Free
+
+**Model ID**: `tinsel-alpha-free`  
+**Family**: tinsel
 #### Specifications
 
 - **Context Window**: 128,000 tokens

@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1156
-- **Last Updated**: 2026-12-04
+- **Total Models**: 1157
+- **Last Updated**: 2026-12-05
 
 ## Models
 
@@ -3186,7 +3186,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 163,840 tokens
 
 
-- **Max Output Tokens**: 147,456 tokens
+- **Max Output Tokens**: 65,536 tokens
 
 
 #### Modalities
@@ -3207,10 +3207,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.26
+- **Standard Input**: $0.28
 
 
-- **Standard Output**: $0.38
+- **Standard Output**: $0.42
 
 
 
@@ -3515,10 +3515,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.68628
+- **Standard Input**: $0.89
 
 
-- **Standard Output**: $1.5428
+- **Standard Output**: $1.5069
 
 
 
@@ -6563,94 +6563,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Magnum v4 72B
-
-**Model ID**: `anthracite-org/magnum-v4-72b`  
-**Family**: anthracite-org
-#### Specifications
-
-- **Context Window**: 32,768 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $2.5
-
-
-- **Standard Output**: $5.0
-
-
-
-
-
-
-
----
-
-
-### Mancer: Weaver (alpha)
-
-**Model ID**: `mancer/weaver`  
-**Family**: mancer
-#### Specifications
-
-- **Context Window**: 8,000 tokens
-
-
-- **Max Output Tokens**: 6,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.3
-
-
-- **Standard Output**: $0.5
-
-
-
-
-
-
-
----
-
-
 ### Meta: Llama 3.1 70B Instruct
 
 **Model ID**: `meta-llama/llama-3.1-70b-instruct`  
@@ -7707,94 +7619,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Mistral Large
-
-**Model ID**: `mistralai/mistral-large`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 102,400 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $2.0
-
-
-- **Standard Output**: $6.0
-
-
-
-
-
-
-
----
-
-
-### Mistral Large 2407
-
-**Model ID**: `mistralai/mistral-large-2407`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 131,072 tokens
-
-
-- **Max Output Tokens**: 104,857 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $2.0
-
-
-- **Standard Output**: $6.0
-
-
-
-
-
-
-
----
-
-
 ### Mistral: Codestral 2508
 
 **Model ID**: `mistralai/codestral-2508`  
@@ -7873,50 +7697,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.45
-
-
-
-
-
-
-
----
-
-
-### Mistral: Devstral 2 2512
-
-**Model ID**: `mistralai/devstral-2512`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 262,144 tokens
-
-
-- **Max Output Tokens**: 209,715 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.4
-
-
-- **Standard Output**: $2.0
 
 
 
@@ -8587,50 +8367,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Mistral: Mixtral 8x22B Instruct
-
-**Model ID**: `mistralai/mixtral-8x22b-instruct`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 65,536 tokens
-
-
-- **Max Output Tokens**: 52,428 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $2.0
-
-
-- **Standard Output**: $6.0
-
-
-
-
-
-
-
----
-
-
 ### Mistral: Pixtral Large 2502
 
 **Model ID**: `mistralai/pixtral-large-2502`  
@@ -8665,50 +8401,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $6.0
-
-
-
-
-
-
-
----
-
-
-### Mistral: Saba
-
-**Model ID**: `mistralai/mistral-saba`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 32,768 tokens
-
-
-- **Max Output Tokens**: 26,214 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.2
-
-
-- **Standard Output**: $0.6
 
 
 
@@ -8837,10 +8529,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.65
+- **Standard Input**: $0.95
 
 
-- **Standard Output**: $3.41
+- **Standard Output**: $4.0
 
 
 
@@ -9385,10 +9077,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 **Family**: gryphe
 #### Specifications
 
-- **Context Window**: 8,192 tokens
+- **Context Window**: 4,096 tokens
 
 
-- **Max Output Tokens**: 7,372 tokens
+- **Max Output Tokens**: 3,686 tokens
 
 
 #### Modalities
@@ -9409,10 +9101,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.3
+- **Standard Input**: $0.08
 
 
-- **Standard Output**: $0.5
+- **Standard Output**: $0.11
 
 
 
@@ -10247,138 +9939,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $5.0
-
-
-
-
-
-
-
----
-
-
-### OpenAI: GPT-3.5 Turbo (older v0613)
-
-**Model ID**: `openai/gpt-3.5-turbo-0613`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 4,095 tokens
-
-
-- **Max Output Tokens**: 3,685 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $2.0
-
-
-
-
-
-
-
----
-
-
-### OpenAI: GPT-3.5 Turbo 16k
-
-**Model ID**: `openai/gpt-3.5-turbo-16k`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 16,385 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $3.0
-
-
-- **Standard Output**: $4.0
-
-
-
-
-
-
-
----
-
-
-### OpenAI: GPT-4
-
-**Model ID**: `openai/gpt-4`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 8,191 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $30.0
-
-
-- **Standard Output**: $60.0
 
 
 
@@ -14291,10 +13851,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.03
+- **Standard Input**: $0.09
 
 
-- **Standard Output**: $0.187
+- **Standard Output**: $0.36
 
 
 
@@ -14358,7 +13918,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 131,072 tokens
 
 
-- **Max Output Tokens**: 65,536 tokens
+- **Max Output Tokens**: 117,964 tokens
 
 
 #### Modalities
@@ -14379,10 +13939,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.17
+- **Standard Input**: $0.03
 
 
-- **Standard Output**: $0.36
+- **Standard Output**: $0.13
 
 
 
@@ -16267,10 +15827,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.085
+- **Standard Input**: $0.084
 
 
-- **Standard Output**: $0.125
+- **Standard Output**: $0.124
 
 
 
@@ -16399,10 +15959,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.12
+- **Standard Input**: $0.116
 
 
-- **Standard Output**: $0.9
+- **Standard Output**: $0.867
 
 
 
@@ -17151,50 +16711,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $1.875
-
-
-
-
-
-
-
----
-
-
-### ReMM SLERP 13B
-
-**Model ID**: `undi95/remm-slerp-l2-13b`  
-**Family**: undi95
-#### Specifications
-
-- **Context Window**: 6,144 tokens
-
-
-- **Max Output Tokens**: 5,529 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.3
-
-
-- **Standard Output**: $0.5
 
 
 
@@ -19087,6 +18603,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.96
+
+
+
+
+
+
+
+---
+
+
+### Tinsel Alpha
+
+**Model ID**: `stealth/tinsel-alpha`  
+**Family**: stealth
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video, file, audio
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.0
+
+
+- **Standard Output**: $0.0
 
 
 
@@ -21218,6 +20778,54 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $7.5
+
+
+
+
+
+
+
+---
+
+
+### anthracite-org/magnum-v4-72b
+
+**Model ID**: `anthracite-org/magnum-v4-72b`  
+**Family**: anthracite-org/magnum-v4-72b
+#### Specifications
+
+- **Context Window**: 16,384 tokens
+
+
+- **Max Output Tokens**: 2,048 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Json output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.0
+
+
+- **Standard Output**: $5.0
 
 
 
@@ -36671,6 +36279,54 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### mancer/weaver
+
+**Model ID**: `mancer/weaver`  
+**Family**: mancer/weaver
+#### Specifications
+
+- **Context Window**: 8,000 tokens
+
+
+- **Max Output Tokens**: 2,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Json output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.75
+
+
+- **Standard Output**: $1.0
+
+
+
+
+
+
+
+---
+
+
 ### meituan/longcat-2.0
 
 **Model ID**: `meituan/longcat-2.0`  
@@ -39690,6 +39346,67 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### mistralai/devstral-2512
+
+**Model ID**: `mistralai/devstral-2512`  
+**Family**: mistralai/devstral-2512
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.39999999999999997
+
+
+- **Standard Output**: $2.0
+
+
+
+
+
+- **Cached Output**: $0.04
+
+
+
+
+
+
+---
+
+
 ### mistralai/devstral-2512:free
 
 **Model ID**: `mistralai/devstral-2512:free`  
@@ -40038,6 +39755,126 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### mistralai/mistral-large
+
+**Model ID**: `mistralai/mistral-large`  
+**Family**: mistralai/mistral-large
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.0
+
+
+- **Standard Output**: $6.0
+
+
+
+
+
+- **Cached Output**: $0.19999999999999998
+
+
+
+
+
+
+---
+
+
+### mistralai/mistral-large-2407
+
+**Model ID**: `mistralai/mistral-large-2407`  
+**Family**: mistralai/mistral-large-2407
+#### Specifications
+
+- **Context Window**: 131,072 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.0
+
+
+- **Standard Output**: $6.0
+
+
+
+
+
+- **Cached Output**: $0.19999999999999998
+
+
+
+
+
+
+---
+
+
 ### mistralai/mistral-large-2411
 
 **Model ID**: `mistralai/mistral-large-2411`  
@@ -40276,6 +40113,65 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### mistralai/mistral-saba
+
+**Model ID**: `mistralai/mistral-saba`  
+**Family**: mistralai/mistral-saba
+#### Specifications
+
+- **Context Window**: 32,768 tokens
+
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.19999999999999998
+
+
+- **Standard Output**: $0.6
+
+
+
+
+
+- **Cached Output**: $0.02
+
+
+
+
+
+
+---
+
+
 ### mistralai/mistral-small-3.1-24b-instruct:free
 
 **Model ID**: `mistralai/mistral-small-3.1-24b-instruct:free`  
@@ -40374,6 +40270,65 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.01
+
+
+
+
+
+
+---
+
+
+### mistralai/mixtral-8x22b-instruct
+
+**Model ID**: `mistralai/mixtral-8x22b-instruct`  
+**Family**: mistralai/mixtral-8x22b-instruct
+#### Specifications
+
+- **Context Window**: 65,536 tokens
+
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.0
+
+
+- **Standard Output**: $6.0
+
+
+
+
+
+- **Cached Output**: $0.19999999999999998
 
 
 
@@ -43703,6 +43658,112 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### openai/gpt-3.5-turbo-0613
+
+**Model ID**: `openai/gpt-3.5-turbo-0613`  
+**Family**: openai/gpt-3.5-turbo-0613
+#### Specifications
+
+- **Context Window**: 4,095 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $2.0
+
+
+
+
+
+
+
+---
+
+
+### openai/gpt-3.5-turbo-16k
+
+**Model ID**: `openai/gpt-3.5-turbo-16k`  
+**Family**: openai/gpt-3.5-turbo-16k
+#### Specifications
+
+- **Context Window**: 16,385 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.0
+
+
+- **Standard Output**: $4.0
+
+
+
+
+
+
+
+---
+
+
 ### openai/gpt-3.5-turbo-instruct
 
 **Model ID**: `openai/gpt-3.5-turbo-instruct`  
@@ -43797,6 +43858,58 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.75
+
+
+
+
+
+
+
+---
+
+
+### openai/gpt-4
+
+**Model ID**: `openai/gpt-4`  
+**Family**: openai/gpt-4
+#### Specifications
+
+- **Context Window**: 8,191 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $30.0
+
+
+- **Standard Output**: $60.0
 
 
 
@@ -53165,6 +53278,56 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### undi95/remm-slerp-l2-13b
+
+**Model ID**: `undi95/remm-slerp-l2-13b`  
+**Family**: undi95/remm-slerp-l2-13b
+#### Specifications
+
+- **Context Window**: 6,144 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Json output
+
+- Structured output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.44999999999999996
+
+
+- **Standard Output**: $0.65
+
+
+
+
+
+
+
+---
+
+
 ### unslopnemo-12b
 
 **Model ID**: `unslopnemo-12b`  
@@ -53539,8 +53702,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 - **Context Window**: 131,072 tokens
 
-
-- **Max Output Tokens**: 6,000 tokens
 
 
 #### Modalities
