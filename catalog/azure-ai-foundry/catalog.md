@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all azure-ai-foundry models av
 
 - **Provider**: azure-ai-foundry
 - **Total Models**: 238
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-06
 
 ## Models
 

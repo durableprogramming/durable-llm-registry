@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 - **Provider**: openrouter
 - **Total Models**: 1157
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-06
 
 ## Models
 
@@ -3318,7 +3318,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 384,000 tokens
 
 
 #### Modalities
@@ -3339,10 +3339,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0458
+- **Standard Input**: $0.06
 
 
-- **Standard Output**: $0.27
+- **Standard Output**: $0.18
 
 
 
@@ -8708,7 +8708,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.253
 
 
-- **Standard Output**: $8.8
+- **Standard Output**: $8.1
 
 
 
@@ -15827,10 +15827,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.084
+- **Standard Input**: $0.085
 
 
-- **Standard Output**: $0.124
+- **Standard Output**: $0.125
 
 
 
@@ -15959,10 +15959,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.116
+- **Standard Input**: $0.119
 
 
-- **Standard Output**: $0.867
+- **Standard Output**: $0.894
 
 
 
@@ -18138,7 +18138,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 65,536 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -18159,10 +18159,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.417
+- **Standard Input**: $0.834
 
 
-- **Standard Output**: $1.2505
+- **Standard Output**: $2.501
 
 
 
@@ -19678,7 +19678,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 131,072 tokens
 
 
 #### Modalities
@@ -19699,10 +19699,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.15
+- **Standard Input**: $0.0356
 
 
-- **Standard Output**: $0.5
+- **Standard Output**: $0.0815
 
 
 

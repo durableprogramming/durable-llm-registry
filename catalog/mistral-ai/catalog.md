@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all mistral-ai models availabl
 
 - **Provider**: mistral-ai
 - **Total Models**: 120
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-06
 
 ## Models
 
@@ -365,8 +365,6 @@ This catalog provides a comprehensive overview of all mistral-ai models availabl
 
 - **Context Window**: 262,144 tokens
 
-
-- **Max Output Tokens**: 209,715 tokens
 
 
 #### Modalities
