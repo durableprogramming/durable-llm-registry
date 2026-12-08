@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all microsoft-foundry models a
 
 - **Provider**: microsoft-foundry
 - **Total Models**: 517
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-08
 
 ## Models
 

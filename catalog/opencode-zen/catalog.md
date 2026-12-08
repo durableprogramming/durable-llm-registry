@@ -7,10 +7,65 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 106
-- **Last Updated**: 2026-12-06
+- **Total Models**: 108
+- **Last Updated**: 2026-12-08
 
 ## Models
+
+
+### Amazon Ergo 1.0
+
+**Model ID**: `amazon-ergo-1.0`  
+**Family**: amazon
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
 
 
 ### BGE M3
@@ -1109,6 +1164,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### DeepSeek V4.1 Flash Free
 
 **Model ID**: `deepseek-v4.1-flash-free`  
+**Family**: deepseek
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### DeepSeek V4.1 Flash Ultra Fast
+
+**Model ID**: `deepseek-v4.1-flash-ultra-fast`  
 **Family**: deepseek
 #### Specifications
 
