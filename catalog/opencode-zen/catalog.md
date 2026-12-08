@@ -7,7 +7,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 108
+- **Total Models**: 107
 - **Last Updated**: 2026-12-08
 
 ## Models
@@ -737,61 +737,6 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 
 - **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $5.0
-
-
-
-
-- **Cached Input**: $1.25
-
-
-- **Cached Output**: $0.5
-
-
-
-
-
-
----
-
-
-### Claude Sonnet 4.5
-
-**Model ID**: `claude-sonnet-4-5`  
-**Family**: claude-sonnet-4
-#### Specifications
-
-- **Context Window**: 200,000 tokens
-
-
-- **Max Output Tokens**: 8,192 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, image
 
 
 - **Output**: text
@@ -4880,6 +4825,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### Muse Ember 1.1 Free
+
+**Model ID**: `muse-ember-1.1-free`  
+**Family**: muse
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### Muse Spark 1.2
 
 **Model ID**: `muse-spark-1.2`  
@@ -5592,54 +5592,6 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 **Model ID**: `tidepool-alpha-free`  
 **Family**: tidepool
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.0
-
-
-- **Standard Output**: $0.0
-
-
-
-
-
-
-
----
-
-
-### Tinsel Alpha Free
-
-**Model ID**: `tinsel-alpha-free`  
-**Family**: tinsel
 #### Specifications
 
 - **Context Window**: 128,000 tokens
