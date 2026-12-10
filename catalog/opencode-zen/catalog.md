@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 107
-- **Last Updated**: 2026-12-08
+- **Total Models**: 110
+- **Last Updated**: 2026-12-10
 
 ## Models
 
@@ -1326,9 +1326,9 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### Flint 40B Free
+### Flint 1.1 Free
 
-**Model ID**: `flint-40b-free`  
+**Model ID**: `flint-v1.1-free`  
 **Family**: flint
 #### Specifications
 
@@ -1360,11 +1360,18 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0
+- **Standard Input**: $1.0
 
 
-- **Standard Output**: $0.0
+- **Standard Output**: $5.0
 
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
 
 
 
@@ -3959,6 +3966,116 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### Grok Imagine Video 1.5
+
+**Model ID**: `grok-imagine-video-1.5`  
+**Family**: grok
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Grok Imagine Video 1.5 Lite
+
+**Model ID**: `grok-imagine-video-1.5-lite`  
+**Family**: grok
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### Hy4 flash Free
 
 **Model ID**: `hy4-flash-free`  
@@ -5433,6 +5550,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### Qwen3.8 Max
 
 **Model ID**: `qwen3.8-max`  
+**Family**: qwen3.8
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Qwen3.8 Omni Flash
+
+**Model ID**: `qwen3.8-omni-flash`  
 **Family**: qwen3.8
 #### Specifications
 
