@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all deepinfra models available
 
 - **Provider**: deepinfra
 - **Total Models**: 282
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ## Models
 
