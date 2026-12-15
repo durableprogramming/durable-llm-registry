@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all opencode models available 
 
 - **Provider**: opencode
 - **Total Models**: 12
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-15
 
 ## Models
 
