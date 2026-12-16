@@ -7,7 +7,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 113
+- **Total Models**: 126
 - **Last Updated**: 2026-12-16
 
 ## Models
@@ -1051,7 +1051,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### DeepSeek V4.1 Flash
+### DeepSeek V4.1 Flash 1214
 
 **Model ID**: `deepseek-v4.1-flash`  
 **Family**: deepseek
@@ -1106,7 +1106,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### DeepSeek V4.1 Flash Fast
+### DeepSeek V4.1 Flash 1214 Fast
 
 **Model ID**: `deepseek-v4.1-flash-fast`  
 **Family**: deepseek
@@ -1161,7 +1161,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### DeepSeek V4.1 Flash Free
+### DeepSeek V4.1 Flash 1214 Free
 
 **Model ID**: `deepseek-v4.1-flash-free`  
 **Family**: deepseek
@@ -1216,7 +1216,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### DeepSeek V4.1 Flash Ultra Fast
+### DeepSeek V4.1 Flash 1214 Ultra Fast
 
 **Model ID**: `deepseek-v4.1-flash-ultra-fast`  
 **Family**: deepseek
@@ -3141,6 +3141,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### GPT-Transcribe
+
+**Model ID**: `gpt-transcribe`  
+**Family**: gpt
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### Gemini 3.5 Flash
 
 **Model ID**: `gemini-3.5-flash`  
@@ -3364,6 +3419,116 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### Gemini 3.8 Flash
 
 **Model ID**: `gemini-3.8-flash`  
+**Family**: gemini
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Gemini 3.8 Flash Lite TTS
+
+**Model ID**: `gemini-3.8-flash-lite-tts`  
+**Family**: gemini
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Gemini 3.8 Flash TTS
+
+**Model ID**: `gemini-3.8-flash-tts`  
 **Family**: gemini
 #### Specifications
 
@@ -3801,6 +3966,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### Gemini Transcribe 1
+
+**Model ID**: `gemini-transcribe-1`  
+**Family**: gemini
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### Grok 4.5
 
 **Model ID**: `grok-4.5`  
@@ -4134,6 +4354,116 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### Grok Imagine Video 1.5 Lite
 
 **Model ID**: `grok-imagine-video-1.5-lite`  
+**Family**: grok
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Grok Voice TTS 1.0
+
+**Model ID**: `grok-voice-tts-1.0`  
+**Family**: grok
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Grok Voice Transcribe 2.0
+
+**Model ID**: `grok-voice-transcribe-2.0`  
 **Family**: grok
 #### Specifications
 
@@ -4616,6 +4946,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 **Model ID**: `kimi-k3.1-pro`  
 **Family**: kimi
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Kokoro 82M
+
+**Model ID**: `kokoro-82m`  
+**Family**: kokoro
 #### Specifications
 
 - **Context Window**: 128,000 tokens
@@ -5877,6 +6262,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### Sonic 3
+
+**Model ID**: `sonic-3`  
+**Family**: sonic
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### SubQ Savant 1.4 Free
 
 **Model ID**: `subq-savant-1.4-free`  
@@ -5971,6 +6411,281 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 - **Standard Output**: $0.0
 
+
+
+
+
+
+
+---
+
+
+### Voxtral Mini Transcribe 3
+
+**Model ID**: `voxtral-mini-transcribe-3`  
+**Family**: voxtral
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Voxtral Small Transcribe 3
+
+**Model ID**: `voxtral-small-transcribe-3`  
+**Family**: voxtral
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Voxtral TTS 3
+
+**Model ID**: `voxtral-tts-3`  
+**Family**: voxtral
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Whisper 3 Large
+
+**Model ID**: `whisper-large-v3`  
+**Family**: whisper
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Whisper Large v3 Turbo
+
+**Model ID**: `whisper-large-v3-turbo`  
+**Family**: whisper
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
 
 
 
