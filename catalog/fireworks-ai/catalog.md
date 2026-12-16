@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ## Overview
 
 - **Provider**: fireworks-ai
-- **Total Models**: 32
-- **Last Updated**: 2026-12-15
+- **Total Models**: 33
+- **Last Updated**: 2026-12-16
 
 ## Models
 
@@ -91,6 +91,50 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 
 - **Standard Output**: $1.2
+
+
+
+
+
+
+
+---
+
+
+### DeepSeek V4.1 Flash 1214
+
+**Model ID**: `accounts/fireworks/models/deepseek-v4p1-flash-1214`  
+**Family**: deepseek-v3
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 20,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.15
+
+
+- **Standard Output**: $0.6
 
 
 
