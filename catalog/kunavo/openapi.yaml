@@ -1,0 +1,105 @@
+openapi: 3.0.3
+info:
+  title: Kunavo model discovery and chat
+  version: '1.4.0'
+  description: >
+    Two operations from the public API. The models response also includes
+    non-chat entries. Select an ID whose kunavo.endpoint is chat before
+    sending messages. The public pricing feed does not need credentials.
+externalDocs:
+  description: Full OpenAPI 3.1 specification
+  url: https://kunavo.com/openapi.json
+servers:
+  - url: https://api.kunavo.com/v1
+security:
+  - bearerAuth: []
+  - apiKeyHeader: []
+paths:
+  /models:
+    get:
+      operationId: listModels
+      summary: Discover enabled models and the operation each one supports
+      responses:
+        '200':
+          description: Current model catalog
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  object: { type: string, enum: [list] }
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Model'
+        '401':
+          description: Missing or invalid credentials
+  /chat/completions:
+    post:
+      operationId: createChatCompletion
+      summary: Send a conversation to a chat model
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [model, messages]
+              properties:
+                model: { type: string }
+                messages:
+                  type: array
+                  items: { type: object, additionalProperties: true }
+                temperature: { type: number, minimum: 0, maximum: 2 }
+                max_tokens: { type: integer }
+                stream: { type: boolean }
+      responses:
+        '200':
+          description: JSON completion or server-sent events ending in [DONE]
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: { type: string }
+                  model: { type: string }
+                  choices:
+                    type: array
+                    items: { type: object, additionalProperties: true }
+                  usage: { type: object, additionalProperties: true }
+            text/event-stream:
+              schema: { type: string }
+        '401':
+          description: Missing or invalid credentials
+        '402':
+          description: Insufficient balance or spend limit reached
+        '404':
+          description: Unknown or disabled model
+        '429':
+          description: Rate limit exceeded
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+    apiKeyHeader:
+      type: apiKey
+      in: header
+      name: x-api-key
+  schemas:
+    Model:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        owned_by: { type: string }
+        context_length: { type: integer }
+        kunavo:
+          type: object
+          properties:
+            endpoint: { type: string }
+            capabilities:
+              type: array
+              items: { type: string }
+            context_window: { type: integer, nullable: true }
+            max_output_tokens: { type: integer, nullable: true }

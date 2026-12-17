@@ -4,7 +4,7 @@
 # "mistral" vs "mistral-ai" or "azure-open-ai" vs "azure-openai".
 class ProviderCanonicalizer
   CANONICAL_NAMES = %w[
-    anthropic azure-openai cohere deepseek fireworks-ai google groq
+    anthropic azure-openai cohere deepseek fireworks-ai google groq kunavo
     mistral-ai openai opencode-zen openrouter perplexity together xai
   ].freeze
 

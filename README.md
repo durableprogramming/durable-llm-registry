@@ -26,6 +26,7 @@ The following providers are currently cataloged:
 - Deepseek
 - Google
 - Groq
+- Kunavo (chat models)
 - Mistral AI
 - OpenAI
 - OpenCode Zen
@@ -56,6 +57,8 @@ A JSON Lines file where each line is a JSON object containing detailed metadata 
 - Supported input/output modalities
 - Capabilities (e.g., function calling)
 - Pricing information
+
+Kunavo chat models come from the [public pricing feed](https://kunavo.com/pricing.json). The catalog shows standard USD rates per million tokens. The JSONL also records cache read and write rates and, where applicable, a separate long-context tier. Above the input threshold, that tier applies to the entire request.
 
 ## Usage
 
