@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all aws-bedrock models availab
 
 - **Provider**: aws-bedrock
 - **Total Models**: 274
-- **Last Updated**: 2026-12-16
+- **Last Updated**: 2026-12-17
 
 ## Models
 
@@ -6369,7 +6369,7 @@ This catalog provides a comprehensive overview of all aws-bedrock models availab
 - **Context Window**: 1,000,000 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 128,000 tokens
 
 
 #### Modalities
@@ -7624,7 +7624,7 @@ This catalog provides a comprehensive overview of all aws-bedrock models availab
 - **Context Window**: 1,000,000 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 128,000 tokens
 
 
 #### Modalities
@@ -13370,7 +13370,7 @@ This catalog provides a comprehensive overview of all aws-bedrock models availab
 - **Context Window**: 1,000,000 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 128,000 tokens
 
 
 #### Modalities

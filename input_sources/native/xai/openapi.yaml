@@ -2693,7 +2693,11 @@ components:
           - 'null'
           description: The unique ID of the compaction item (e.g. `cmp_<uuid>`).
         type:
-          type: string
+          oneOf:
+          - type: string
+            description: Type tag for a compaction item. Always `"compaction"`.
+            enum:
+            - compaction
           description: The type of the item. Always `"compaction"`.
     CompleteRequest:
       type: object
