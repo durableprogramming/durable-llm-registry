@@ -156,6 +156,7 @@ class TestFeatureMatrixUpdater < Minitest::Test
       Providers::Fireworks,
       Providers::Google,
       Providers::Groq,
+      Providers::Kunavo,
       Providers::Mistral,
       Providers::Openai,
       Providers::Opencode,

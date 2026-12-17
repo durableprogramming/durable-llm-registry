@@ -11,6 +11,7 @@ This matrix shows which providers support dynamic pulling of API specifications,
 | Fireworks | ❌ | ✅ | ✅ |
 | Google | ❌ | ❌ | ❌ |
 | Groq | ❌ | ✅ | ❌ |
+| Kunavo | ❌ | ✅ | ✅ |
 | Mistral | ❌ | ✅ | ❌ |
 | Openai | ✅ | ❌ | ❌ |
 | Opencode | ❌ | ✅ | ✅ |
