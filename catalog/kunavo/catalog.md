@@ -1,31 +1,1163 @@
 # Kunavo API Catalog
 
-This catalog covers chat models only. Use a chat ID from `GET /v1/models` with `POST /v1/chat/completions`. Check `kunavo.endpoint` before sending a request. The list also includes media models.
 
-The [API subset](openapi.yaml) documents authentication, chat and model discovery. The [JSON Lines catalog](models.jsonl) includes capabilities, cache prices and long-context tiers. Rates are USD per million tokens. If the input exceeds a listed threshold, the higher tier applies to the whole request.
 
-| Model ID | Context | Output limit | Standard input | Standard output | Long-context threshold |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `claude-fable-5` | 1000000 | 128000 | 7 | 35 | — |
-| `claude-fable-5-1` | 1000000 | 128000 | 7 | 35 | — |
-| `claude-fable-5-2` | 1000000 | 128000 | 5.6 | 28 | — |
-| `claude-haiku-4-5` | 200000 | 64000 | 0.7 | 3.5 | — |
-| `claude-haiku-5-5` | 1000000 | 128000 | 0.07 | 0.35 | 100000 |
-| `claude-opus-4-6` | 1000000 | 128000 | 3.5 | 17.5 | — |
-| `claude-opus-4-7` | 1000000 | 128000 | 3.5 | 17.5 | — |
-| `claude-opus-4-8` | 1000000 | 128000 | 3.5 | 17.5 | — |
-| `claude-opus-5` | 1000000 | 128000 | 3.5 | 17.5 | — |
-| `claude-opus-5-5` | 1000000 | 128000 | 2.8 | 14 | — |
-| `claude-sonnet-4-6` | 1000000 | 128000 | 2.1 | 10.5 | — |
-| `claude-sonnet-5` | 1000000 | 128000 | 1.4 | 7 | — |
-| `claude-sonnet-5-5` | 1000000 | 128000 | 1.4 | 7 | — |
-| `gpt-5-5` | 1050000 | 128000 | 2 | 12 | 272000 |
-| `gpt-5-6-sol` | 1050000 | 128000 | 2 | 12 | 272000 |
-| `gpt-5-6-terra` | 1050000 | 128000 | 0.7 | 4.2 | 272000 |
-| `gpt-6-astra` | 1050000 | 128000 | 4 | 20 | 272000 |
-| `gpt-6-luna` | 1050000 | 128000 | 0.04 | 0.2 | 272000 |
-| `gpt-6-sol` | 1050000 | 128000 | 0.8 | 4 | 272000 |
-| `gpt-6-1-sol` | 1050000 | 128000 | 0.8 | 4 | 272000 |
-| `gpt-6-1-terra` | 1050000 | 128000 | 0.4 | 2 | 272000 |
-| `gpt-6-2-astra` | 1050000 | 128000 | 3.2 | 16 | 272000 |
-| `gpt-6-2-sol` | 1050000 | 128000 | 0.8 | 4 | 272000 |
+This catalog provides a comprehensive overview of all kunavo models available through the LLM Kit.
+
+## Overview
+
+- **Provider**: kunavo
+- **Total Models**: 23
+- **Last Updated**: 2026-12-18
+
+## Models
+
+
+### Claude Fable 5
+
+**Model ID**: `claude-fable-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $7
+
+
+- **Standard Output**: $35
+
+
+
+
+
+
+
+---
+
+
+### Claude Fable 5.1
+
+**Model ID**: `claude-fable-5-1`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $7
+
+
+- **Standard Output**: $35
+
+
+
+
+
+
+
+---
+
+
+### Claude Fable 5.2
+
+**Model ID**: `claude-fable-5-2`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $5.6
+
+
+- **Standard Output**: $28
+
+
+
+
+
+
+
+---
+
+
+### Claude Haiku 4.5
+
+**Model ID**: `claude-haiku-4-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 200,000 tokens
+
+
+- **Max Output Tokens**: 64,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.7
+
+
+- **Standard Output**: $3.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Haiku 5.5
+
+**Model ID**: `claude-haiku-5-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.07
+
+
+- **Standard Output**: $0.35
+
+
+
+
+
+
+
+---
+
+
+### Claude Opus 4.6
+
+**Model ID**: `claude-opus-4-6`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.5
+
+
+- **Standard Output**: $17.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Opus 4.7
+
+**Model ID**: `claude-opus-4-7`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.5
+
+
+- **Standard Output**: $17.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Opus 4.8
+
+**Model ID**: `claude-opus-4-8`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.5
+
+
+- **Standard Output**: $17.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Opus 5
+
+**Model ID**: `claude-opus-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.5
+
+
+- **Standard Output**: $17.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Opus 5.5
+
+**Model ID**: `claude-opus-5-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.8
+
+
+- **Standard Output**: $14
+
+
+
+
+
+
+
+---
+
+
+### Claude Sonnet 4.6
+
+**Model ID**: `claude-sonnet-4-6`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.1
+
+
+- **Standard Output**: $10.5
+
+
+
+
+
+
+
+---
+
+
+### Claude Sonnet 5
+
+**Model ID**: `claude-sonnet-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $7
+
+
+
+
+
+
+
+---
+
+
+### Claude Sonnet 5.5
+
+**Model ID**: `claude-sonnet-5-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $7
+
+
+
+
+
+
+
+---
+
+
+### GPT-5.5
+
+**Model ID**: `gpt-5-5`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2
+
+
+- **Standard Output**: $12
+
+
+
+
+
+
+
+---
+
+
+### GPT-5.6 Sol
+
+**Model ID**: `gpt-5-6-sol`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2
+
+
+- **Standard Output**: $12
+
+
+
+
+
+
+
+---
+
+
+### GPT-5.6 Terra
+
+**Model ID**: `gpt-5-6-terra`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.7
+
+
+- **Standard Output**: $4.2
+
+
+
+
+
+
+
+---
+
+
+### GPT-6 Astra
+
+**Model ID**: `gpt-6-astra`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $4
+
+
+- **Standard Output**: $20
+
+
+
+
+
+
+
+---
+
+
+### GPT-6 Luna
+
+**Model ID**: `gpt-6-luna`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.04
+
+
+- **Standard Output**: $0.2
+
+
+
+
+
+
+
+---
+
+
+### GPT-6 Sol
+
+**Model ID**: `gpt-6-sol`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.8
+
+
+- **Standard Output**: $4
+
+
+
+
+
+
+
+---
+
+
+### GPT-6.1 Sol
+
+**Model ID**: `gpt-6-1-sol`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.8
+
+
+- **Standard Output**: $4
+
+
+
+
+
+
+
+---
+
+
+### GPT-6.1 Terra
+
+**Model ID**: `gpt-6-1-terra`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.4
+
+
+- **Standard Output**: $2
+
+
+
+
+
+
+
+---
+
+
+### GPT-6.2 Astra
+
+**Model ID**: `gpt-6-2-astra`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.2
+
+
+- **Standard Output**: $16
+
+
+
+
+
+
+
+---
+
+
+### GPT-6.2 Sol
+
+**Model ID**: `gpt-6-2-sol`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.8
+
+
+- **Standard Output**: $4
+
+
+
+
+
+
+
+---
+
+

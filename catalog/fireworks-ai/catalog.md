@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 - **Provider**: fireworks-ai
 - **Total Models**: 34
-- **Last Updated**: 2026-12-17
+- **Last Updated**: 2026-12-18
 
 ## Models
 
@@ -541,6 +541,50 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ---
 
 
+### MiniMax M3.1 Flash
+
+**Model ID**: `accounts/fireworks/models/minimax-m3p1-flash`  
+**Family**: minimax-m3p1
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.15
+
+
+- **Standard Output**: $0.6
+
+
+
+
+
+
+
+---
+
+
 ### MiniMax M4
 
 **Model ID**: `accounts/fireworks/models/minimax-m4`  
@@ -805,9 +849,9 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ---
 
 
-### Ultramarine 1 Flash (US)
+### Ultramarine 1 Flash
 
-**Model ID**: `accounts/fireworks/models/ultramarine-1-flash-us`  
+**Model ID**: `accounts/fireworks/models/ultramarine-1-flash`  
 **Family**: ultramarine-1
 #### Specifications
 
@@ -944,57 +988,6 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 
 - **Cached Output**: $0.16999999999999998
-
-
-
-
-
-
----
-
-
-### accounts/fireworks/models/minimax-m3p1-flash
-
-**Model ID**: `accounts/fireworks/models/minimax-m3p1-flash`  
-**Family**: accounts/fireworks/models/minimax-m3p1-flash
-#### Specifications
-
-- **Context Window**: 1,048,576 tokens
-
-
-
-#### Modalities
-
-
-- **Input**: text, image
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.15
-
-
-- **Standard Output**: $0.6
-
-
-
-
-
-- **Cached Output**: $0.015
 
 
 
