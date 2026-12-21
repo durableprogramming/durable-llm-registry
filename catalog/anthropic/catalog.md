@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all anthropic models available
 ## Overview
 
 - **Provider**: anthropic
-- **Total Models**: 32
-- **Last Updated**: 2026-12-20
+- **Total Models**: 34
+- **Last Updated**: 2026-12-21
 
 ## Models
 
@@ -123,9 +123,9 @@ This catalog provides a comprehensive overview of all anthropic models available
 ---
 
 
-### Claude Opus 5.5
+### Claude Opus 5.6
 
-**Model ID**: `claude-opus-5-5`  
+**Model ID**: `claude-opus-5-6`  
 **Family**: claude-opus
 #### Specifications
 
@@ -178,9 +178,9 @@ This catalog provides a comprehensive overview of all anthropic models available
 ---
 
 
-### Claude Sonnet 5.5
+### Claude Sonnet 5.6
 
-**Model ID**: `claude-sonnet-5-5`  
+**Model ID**: `claude-sonnet-5-6`  
 **Family**: claude-sonnet
 #### Specifications
 
@@ -1744,6 +1744,77 @@ This catalog provides a comprehensive overview of all anthropic models available
 ---
 
 
+### claude-opus-5-5
+
+**Model ID**: `claude-opus-5-5`  
+**Family**: claude-opus-5-5
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Parallel function calling
+
+- System messages
+
+- Prompt caching
+
+- Cache control
+
+- Structured output
+
+- Json output
+
+- Code execution
+
+- Mid conversation system messages
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $4.0
+
+
+- **Standard Output**: $20.0
+
+
+
+
+- **Cached Input**: $5.0
+
+
+- **Cached Output**: $0.19999999999999998
+
+
+
+
+
+
+---
+
+
 ### claude-sonnet-4-20250514
 
 **Model ID**: `claude-sonnet-4-20250514`  
@@ -2072,6 +2143,77 @@ This catalog provides a comprehensive overview of all anthropic models available
 
 
 - **Cached Output**: $0.19999999999999998
+
+
+
+
+
+
+---
+
+
+### claude-sonnet-5-5
+
+**Model ID**: `claude-sonnet-5-5`  
+**Family**: claude-sonnet-5-5
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Parallel function calling
+
+- System messages
+
+- Prompt caching
+
+- Cache control
+
+- Structured output
+
+- Json output
+
+- Code execution
+
+- Mid conversation system messages
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.0
+
+
+- **Standard Output**: $10.0
+
+
+
+
+- **Cached Input**: $2.5
+
+
+- **Cached Output**: $0.09999999999999999
 
 
 

@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 138
-- **Last Updated**: 2026-12-20
+- **Total Models**: 140
+- **Last Updated**: 2026-12-21
 
 ## Models
 
@@ -776,6 +776,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
+### Claude Opus 5.6
+
+**Model ID**: `claude-opus-5-6`  
+**Family**: claude-opus-5
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
 ### Claude Sonnet 4.6
 
 **Model ID**: `claude-sonnet-4-6`  
@@ -889,6 +944,61 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### Claude Sonnet 5.5
 
 **Model ID**: `claude-sonnet-5-5`  
+**Family**: claude-sonnet-5
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.0
+
+
+- **Standard Output**: $5.0
+
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
+
+
+
+
+
+
+---
+
+
+### Claude Sonnet 5.6
+
+**Model ID**: `claude-sonnet-5-6`  
 **Family**: claude-sonnet-5
 #### Specifications
 
