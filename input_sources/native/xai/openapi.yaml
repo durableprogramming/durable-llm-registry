@@ -5800,20 +5800,22 @@ components:
             enum:
             - output_text
       - type: object
-        description: 'Image input. Note: Storing and fetching images is not fully
-          supported at the moment.'
+        description: Image input for vision models. Set either `image_url` or `file_id`.
         required:
-        - image_url
         - type
         properties:
           file_id:
             type:
             - string
             - 'null'
-            description: Only included for compatibility.
+            description: File ID of an uploaded image from the Files API. Mutually
+              exclusive with `image_url`.
           image_url:
-            type: string
-            description: A public URL of image prompt, only available for vision models.
+            type:
+            - string
+            - 'null'
+            description: Public URL or base64 data URL of the image. Mutually exclusive
+              with `file_id`.
           type:
             type: string
             enum:

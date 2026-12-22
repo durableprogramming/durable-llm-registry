@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all deepgram models available 
 
 - **Provider**: deepgram
 - **Total Models**: 145
-- **Last Updated**: 2026-12-21
+- **Last Updated**: 2026-12-22
 
 ## Models
 
