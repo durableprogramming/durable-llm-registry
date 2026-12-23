@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1202
-- **Last Updated**: 2026-12-22
+- **Total Models**: 1203
+- **Last Updated**: 2026-12-23
 
 ## Models
 
@@ -395,10 +395,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.448
+- **Standard Input**: $0.485
 
 
-- **Standard Output**: $1.357
+- **Standard Output**: $1.466
 
 
 
@@ -3100,7 +3100,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 393,216 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -3121,10 +3121,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.15
+- **Standard Input**: $0.02
 
 
-- **Standard Output**: $0.6
+- **Standard Output**: $0.1
 
 
 
@@ -3737,10 +3737,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.76402
+- **Standard Input**: $0.75557
 
 
-- **Standard Output**: $1.5734
+- **Standard Output**: $1.5863
 
 
 
@@ -4024,7 +4024,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 393,216 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -4045,10 +4045,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.15
+- **Standard Input**: $0.02
 
 
-- **Standard Output**: $0.6
+- **Standard Output**: $0.1
 
 
 
@@ -4133,10 +4133,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.045
+- **Standard Input**: $0.024
 
 
-- **Standard Output**: $0.147
+- **Standard Output**: $0.088
 
 
 
@@ -6046,7 +6046,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 131,072 tokens
 
 
-- **Max Output Tokens**: 117,964 tokens
+- **Max Output Tokens**: 16,384 tokens
 
 
 #### Modalities
@@ -6070,7 +6070,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.08
 
 
-- **Standard Output**: $0.45
+- **Standard Output**: $0.16
 
 
 
@@ -6090,7 +6090,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 131,072 tokens
 
 
-- **Max Output Tokens**: 117,964 tokens
+- **Max Output Tokens**: 16,384 tokens
 
 
 #### Modalities
@@ -6111,10 +6111,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.04
+- **Standard Input**: $0.05
 
 
-- **Standard Output**: $0.05
+- **Standard Output**: $0.1
 
 
 
@@ -6873,6 +6873,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Google: Nano Banana 3 (batch)
+
+**Model ID**: `google/gemini-nano-banana-3:batch`  
+**Family**: google
+#### Specifications
+
+- **Context Window**: 131,072 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: image, text
+
+
+- **Output**: image, text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.75
+
+
+- **Standard Output**: $3.75
+
+
+
+
+
+
+
+---
+
+
 ### Google: Nano Banana Pro (Gemini 3 Pro Image Preview)
 
 **Model ID**: `google/gemini-3-pro-image-preview`  
@@ -7299,10 +7343,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $3.2
+- **Standard Input**: $4.0
 
 
-- **Standard Output**: $17.6
+- **Standard Output**: $22.0
 
 
 
@@ -7630,7 +7674,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 524,288 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -9587,10 +9631,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.2298
+- **Standard Input**: $0.3
 
 
-- **Standard Output**: $8.991
+- **Standard Output**: $8.0
 
 
 
@@ -9807,10 +9851,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.2298
+- **Standard Input**: $0.3
 
 
-- **Standard Output**: $8.991
+- **Standard Output**: $8.0
 
 
 
@@ -12929,10 +12973,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $5.0
+- **Standard Input**: $5.5
 
 
-- **Standard Output**: $30.0
+- **Standard Output**: $33.0
 
 
 
@@ -16116,7 +16160,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 235,929 tokens
+- **Max Output Tokens**: 16,384 tokens
 
 
 #### Modalities
@@ -16137,7 +16181,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.1
+- **Standard Input**: $0.09
 
 
 - **Standard Output**: $1.1
@@ -16556,7 +16600,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 235,929 tokens
 
 
 #### Modalities
@@ -16577,10 +16621,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.065
+- **Standard Input**: $0.15
 
 
-- **Standard Output**: $0.75
+- **Standard Output**: $1.0
 
 
 
@@ -19437,10 +19481,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.02475
+- **Standard Input**: $0.06
 
 
-- **Standard Output**: $0.099
+- **Standard Output**: $0.24
 
 
 
@@ -20713,10 +20757,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.11
+- **Standard Input**: $0.075
 
 
-- **Standard Output**: $0.6
+- **Standard Output**: $0.25
 
 
 
@@ -21065,10 +21109,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.11
+- **Standard Input**: $0.075
 
 
-- **Standard Output**: $0.6
+- **Standard Output**: $0.25
 
 
 
