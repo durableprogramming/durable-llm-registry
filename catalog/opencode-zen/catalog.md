@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 140
-- **Last Updated**: 2026-12-23
+- **Total Models**: 139
+- **Last Updated**: 2026-12-24
 
 ## Models
 
@@ -4791,7 +4791,7 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ---
 
 
-### Hy4 flash Free
+### Hy4.1 flash Free
 
 **Model ID**: `hy4-flash-free`  
 **Family**: hy4
@@ -4825,11 +4825,18 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0
+- **Standard Input**: $1.0
 
 
-- **Standard Output**: $0.0
+- **Standard Output**: $5.0
 
+
+
+
+- **Cached Input**: $1.25
+
+
+- **Cached Output**: $0.5
 
 
 
@@ -7036,61 +7043,6 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 
 **Model ID**: `sonic-3`  
 **Family**: sonic
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $5.0
-
-
-
-
-- **Cached Input**: $1.25
-
-
-- **Cached Output**: $0.5
-
-
-
-
-
-
----
-
-
-### SubQ Savant 1.4 Free
-
-**Model ID**: `subq-savant-1.4-free`  
-**Family**: subq
 #### Specifications
 
 - **Context Window**: 128,000 tokens

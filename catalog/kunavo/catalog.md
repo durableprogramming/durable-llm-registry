@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all kunavo models available th
 ## Overview
 
 - **Provider**: kunavo
-- **Total Models**: 23
-- **Last Updated**: 2026-12-23
+- **Total Models**: 22
+- **Last Updated**: 2026-12-24
 
 ## Models
 
@@ -851,56 +851,6 @@ This catalog provides a comprehensive overview of all kunavo models available th
 
 
 - **Standard Output**: $20
-
-
-
-
-
-
-
----
-
-
-### GPT-6 Luna
-
-**Model ID**: `gpt-6-luna`  
-**Family**: openai
-#### Specifications
-
-- **Context Window**: 1,050,000 tokens
-
-
-- **Max Output Tokens**: 128,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-- Reasoning
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.04
-
-
-- **Standard Output**: $0.2
 
 
 
