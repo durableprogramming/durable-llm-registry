@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1204
-- **Last Updated**: 2026-12-24
+- **Total Models**: 1205
+- **Last Updated**: 2026-12-25
 
 ## Models
 
@@ -3209,10 +3209,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.66
+- **Standard Input**: $1.32
 
 
-- **Standard Output**: $1.98
+- **Standard Output**: $3.96
 
 
 
@@ -3737,10 +3737,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.87894
+- **Standard Input**: $0.89
 
 
-- **Standard Output**: $1.5146
+- **Standard Output**: $1.5069
 
 
 
@@ -3781,10 +3781,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.66
+- **Standard Input**: $1.32
 
 
-- **Standard Output**: $1.98
+- **Standard Output**: $3.96
 
 
 
@@ -3825,10 +3825,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.13
+- **Standard Input**: $0.05
 
 
-- **Standard Output**: $0.59
+- **Standard Output**: $0.24
 
 
 
@@ -3892,7 +3892,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 393,216 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -3913,10 +3913,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.098
+- **Standard Input**: $0.04
 
 
-- **Standard Output**: $0.294
+- **Standard Output**: $0.3
 
 
 
@@ -6155,10 +6155,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.06375
+- **Standard Input**: $0.05625
 
 
-- **Standard Output**: $0.19125
+- **Standard Output**: $0.16875
 
 
 
@@ -6287,10 +6287,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.2
+- **Standard Input**: $0.069
 
 
-- **Standard Output**: $0.4
+- **Standard Output**: $0.115
 
 
 
@@ -8026,7 +8026,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 262,144 tokens
 
 
 #### Modalities
@@ -9723,6 +9723,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $5.583
+
+
+
+
+
+
+
+---
+
+
+### MoonshotAI: Kimi K3.2 Flash
+
+**Model ID**: `moonshotai/kimi-k3.2-flash`  
+**Family**: moonshotai
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 943,718 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.2
 
 
 
@@ -16952,7 +16996,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,000,000 tokens
 
 
-- **Max Output Tokens**: 65,536 tokens
+- **Max Output Tokens**: 131,072 tokens
 
 
 #### Modalities
@@ -20581,10 +20625,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0774
+- **Standard Input**: $0.45
 
 
-- **Standard Output**: $1.554
+- **Standard Output**: $2.0
 
 
 
