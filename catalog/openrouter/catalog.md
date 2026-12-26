@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1205
-- **Last Updated**: 2026-12-25
+- **Total Models**: 1208
+- **Last Updated**: 2026-12-26
 
 ## Models
 
@@ -395,10 +395,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.485
+- **Standard Input**: $0.5
 
 
-- **Standard Output**: $1.466
+- **Standard Output**: $1.286
 
 
 
@@ -3913,10 +3913,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.04
+- **Standard Input**: $0.045
 
 
-- **Standard Output**: $0.3
+- **Standard Output**: $0.25
 
 
 
@@ -4133,10 +4133,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.025
+- **Standard Input**: $0.026
 
 
-- **Standard Output**: $0.15
+- **Standard Output**: $0.151
 
 
 
@@ -6290,7 +6290,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Standard Input**: $0.069
 
 
-- **Standard Output**: $0.115
+- **Standard Output**: $0.116
 
 
 
@@ -9654,7 +9654,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 65,535 tokens
 
 
 #### Modalities
@@ -9675,10 +9675,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $4.0
+- **Standard Input**: $2.0
 
 
-- **Standard Output**: $20.0
+- **Standard Output**: $10.0
 
 
 
@@ -9918,7 +9918,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 65,535 tokens
 
 
 #### Modalities
@@ -9939,10 +9939,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $4.0
+- **Standard Input**: $2.0
 
 
-- **Standard Output**: $20.0
+- **Standard Output**: $10.0
 
 
 
@@ -15961,10 +15961,54 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.1
+- **Standard Input**: $0.09
 
 
 - **Standard Output**: $0.3
+
+
+
+
+
+
+
+---
+
+
+### Qwen: Qwen3 30B A3B Instruct 2507 (TEE)
+
+**Model ID**: `qwen/qwen3-30b-a3b-instruct-2507:tee`  
+**Family**: qwen
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.1
+
+
+- **Standard Output**: $0.32
 
 
 
@@ -16195,6 +16239,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Qwen: Qwen3 Coder Next (TEE)
+
+**Model ID**: `qwen/qwen3-coder-next:tee`  
+**Family**: qwen
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.11
+
+
+- **Standard Output**: $0.8
+
+
+
+
+
+
+
+---
+
+
 ### Qwen: Qwen3 Next 80B A3B Instruct
 
 **Model ID**: `qwen/qwen3-next-80b-a3b-instruct`  
@@ -16380,7 +16468,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 81,920 tokens
+- **Max Output Tokens**: 235,929 tokens
 
 
 #### Modalities
@@ -16401,10 +16489,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.45
+- **Standard Input**: $0.5
 
 
-- **Standard Output**: $3.0
+- **Standard Output**: $3.6
 
 
 
@@ -19353,6 +19441,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $0.1405
+
+
+
+
+
+
+
+---
+
+
+### Tencent: Hy4.1 flash (TEE)
+
+**Model ID**: `tencent/hy4.1-flash:tee`  
+**Family**: tencent
+#### Specifications
+
+- **Context Window**: 1,048,576 tokens
+
+
+- **Max Output Tokens**: 65,536 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.15
+
+
+- **Standard Output**: $0.6
 
 
 

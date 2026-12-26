@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ## Overview
 
 - **Provider**: fireworks-ai
-- **Total Models**: 34
-- **Last Updated**: 2026-12-25
+- **Total Models**: 35
+- **Last Updated**: 2026-12-26
 
 ## Models
 
@@ -267,6 +267,50 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 
 - **Standard Output**: $0.5
+
+
+
+
+
+
+
+---
+
+
+### GLM 5.4
+
+**Model ID**: `accounts/fireworks/models/glm-5p4`  
+**Family**: glm-4p5v
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $4.4
 
 
 
