@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ## Overview
 
 - **Provider**: fireworks-ai
-- **Total Models**: 35
-- **Last Updated**: 2026-12-27
+- **Total Models**: 36
+- **Last Updated**: 2026-12-28
 
 ## Models
 
@@ -927,6 +927,50 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 
 - **Standard Output**: $0.5
+
+
+
+
+
+
+
+---
+
+
+### Ultramarine 1.5 Flash
+
+**Model ID**: `accounts/fireworks/models/ultramarine-1p5-flash`  
+**Family**: ultramarine-1p5
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.0
 
 
 

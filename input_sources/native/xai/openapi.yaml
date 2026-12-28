@@ -2098,6 +2098,16 @@ components:
             "$ref": "#/components/schemas/Message"
           description: A list of messages that make up the chat conversation. Different
             models support different message types, such as image and text.
+        min_p:
+          type:
+          - number
+          - 'null'
+          format: float
+          description: 'Min-p sampling: tokens whose probability is below `min_p`
+            times the probability of the most likely token are excluded from sampling.
+            Disabled when unset.'
+          maximum: 1
+          minimum: 0
         model:
           type: string
           description: Model name for the model to use. Obtainable from <https://console.x.ai/team/default/models>
