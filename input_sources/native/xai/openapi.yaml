@@ -2105,7 +2105,8 @@ components:
           format: float
           description: 'Min-p sampling: tokens whose probability is below `min_p`
             times the probability of the most likely token are excluded from sampling.
-            Disabled when unset.'
+            When a model has a default min_p, requests that omit it or send a lower
+            value are sampled at that default. Otherwise it is disabled when unset.'
           maximum: 1
           minimum: 0
         model:
@@ -6034,7 +6035,8 @@ components:
           format: float
           description: 'Min-p sampling: tokens whose probability is below `min_p`
             times the probability of the most likely token are excluded from sampling.
-            Disabled when unset.'
+            When a model has a default min_p, requests that omit it or send a lower
+            value are sampled at that default. Otherwise it is disabled when unset.'
           maximum: 1
           minimum: 0
         model:

@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ## Overview
 
 - **Provider**: fireworks-ai
-- **Total Models**: 36
-- **Last Updated**: 2026-12-29
+- **Total Models**: 38
+- **Last Updated**: 2026-12-30
 
 ## Models
 
@@ -541,6 +541,50 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 ---
 
 
+### Kimi K3.2 Flash
+
+**Model ID**: `accounts/fireworks/models/kimi-k3p2-flash`  
+**Family**: kimi-k2
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 20,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $1.2
+
+
+
+
+
+
+
+---
+
+
 ### MiniMax M3
 
 **Model ID**: `accounts/fireworks/models/minimax-m3`  
@@ -795,6 +839,54 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 
 - **Standard Output**: $0.2
+
+
+
+
+
+
+
+---
+
+
+### NVIDIA Nemotron 3.5 Super VL
+
+**Model ID**: `accounts/fireworks/models/nemotron-3p5-super-vl`  
+**Family**: nemotron-3p5
+#### Specifications
+
+- **Context Window**: 128,000 tokens
+
+
+- **Max Output Tokens**: 4,096 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Vision
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.2
+
+
+- **Standard Output**: $0.5
 
 
 
