@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all kunavo models available th
 
 - **Provider**: kunavo
 - **Total Models**: 22
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2026-12-31
 
 ## Models
 

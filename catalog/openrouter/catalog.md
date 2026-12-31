@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1211
-- **Last Updated**: 2026-12-30
+- **Total Models**: 1212
+- **Last Updated**: 2026-12-31
 
 ## Models
 
@@ -395,10 +395,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.496
+- **Standard Input**: $0.44
 
 
-- **Standard Output**: $1.451
+- **Standard Output**: $1.317
 
 
 
@@ -3716,7 +3716,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 393,216 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -3737,10 +3737,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.89908
+- **Standard Input**: $1.3
 
 
-- **Standard Output**: $1.79816
+- **Standard Output**: $2.6
 
 
 
@@ -6199,10 +6199,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.087
+- **Standard Input**: $0.079
 
 
-- **Standard Output**: $0.146
+- **Standard Output**: $0.132
 
 
 
@@ -7973,50 +7973,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
-### Microsoft: Phi 4
-
-**Model ID**: `microsoft/phi-4`  
-**Family**: microsoft
-#### Specifications
-
-- **Context Window**: 16,384 tokens
-
-
-- **Max Output Tokens**: 14,745 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.07
-
-
-- **Standard Output**: $0.14
-
-
-
-
-
-
-
----
-
-
 ### MiniMax: MiniMax M2.5
 
 **Model ID**: `minimax/minimax-m2.5`  
@@ -8271,94 +8227,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Output**: $3.1
-
-
-
-
-
-
-
----
-
-
-### Mistral: Codestral 2508
-
-**Model ID**: `mistralai/codestral-2508`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 256,000 tokens
-
-
-- **Max Output Tokens**: 204,800 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.3
-
-
-- **Standard Output**: $0.9
-
-
-
-
-
-
-
----
-
-
-### Mistral: Codestral 2508 (batch)
-
-**Model ID**: `mistralai/codestral-2508:batch`  
-**Family**: mistralai
-#### Specifications
-
-- **Context Window**: 256,000 tokens
-
-
-- **Max Output Tokens**: 204,800 tokens
-
-
-#### Modalities
-
-
-- **Input**: text, file
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.15
-
-
-- **Standard Output**: $0.45
 
 
 
@@ -17325,10 +17193,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.16
+- **Standard Input**: $0.12
 
 
-- **Standard Output**: $2.0
+- **Standard Output**: $1.5
 
 
 
@@ -17589,10 +17457,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.06
+- **Standard Input**: $0.02
 
 
-- **Standard Output**: $0.36
+- **Standard Output**: $0.15
 
 
 
@@ -17876,7 +17744,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 131,072 tokens
+- **Max Output Tokens**: 943,718 tokens
 
 
 #### Modalities
@@ -17897,10 +17765,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.125
+- **Standard Input**: $0.26
 
 
-- **Standard Output**: $0.4
+- **Standard Output**: $1.0
 
 
 
@@ -21123,6 +20991,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Z.ai: GLM 5.4 (TEE)
+
+**Model ID**: `z-ai/glm-5.4:tee`  
+**Family**: z-ai
+#### Specifications
+
+- **Context Window**: 262,144 tokens
+
+
+- **Max Output Tokens**: 131,072 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image, video
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $4.4
+
+
+
+
+
+
+
+---
+
+
 ### Z.ai: GLM 5V Turbo
 
 **Model ID**: `z-ai/glm-5v-turbo`  
@@ -21305,16 +21217,16 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 **Family**: ~z-ai
 #### Specifications
 
-- **Context Window**: 1,048,576 tokens
+- **Context Window**: 262,144 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 131,072 tokens
 
 
 #### Modalities
 
 
-- **Input**: text
+- **Input**: text, image, video
 
 
 - **Output**: text
@@ -21329,10 +21241,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $1.8
+- **Standard Input**: $1.4
 
 
-- **Standard Output**: $5.75
+- **Standard Output**: $4.4
 
 
 
@@ -39245,6 +39157,56 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### microsoft/phi-4
+
+**Model ID**: `microsoft/phi-4`  
+**Family**: microsoft/phi-4
+#### Specifications
+
+- **Context Window**: 16,384 tokens
+
+
+- **Max Output Tokens**: 16,384 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Json output
+
+- Structured output
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.065
+
+
+- **Standard Output**: $0.14
+
+
+
+
+
+
+
+---
+
+
 ### microsoft/phi-4-mini-instruct
 
 **Model ID**: `microsoft/phi-4-mini-instruct`  
@@ -41109,6 +41071,126 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 
+
+
+
+
+
+
+---
+
+
+### mistralai/codestral-2508
+
+**Model ID**: `mistralai/codestral-2508`  
+**Family**: mistralai/codestral-2508
+#### Specifications
+
+- **Context Window**: 256,000 tokens
+
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $0.8999999999999999
+
+
+
+
+
+- **Cached Output**: $0.03
+
+
+
+
+
+
+---
+
+
+### mistralai/codestral-2508:batch
+
+**Model ID**: `mistralai/codestral-2508:batch`  
+**Family**: mistralai/codestral-2508:batch
+#### Specifications
+
+- **Context Window**: 256,000 tokens
+
+
+- **Max Output Tokens**: 204,800 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, pdf
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Json output
+
+- Prompt caching
+
+- Structured output
+
+- Tool choice
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.3
+
+
+- **Standard Output**: $0.8999999999999999
+
+
+
+
+
+- **Cached Output**: $0.03
 
 
 
