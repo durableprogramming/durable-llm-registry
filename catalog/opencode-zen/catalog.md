@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ## Overview
 
 - **Provider**: opencode-zen
-- **Total Models**: 142
-- **Last Updated**: 2026-12-31
+- **Total Models**: 140
+- **Last Updated**: 2027-01-01
 
 ## Models
 
@@ -1597,61 +1597,6 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### GLM 5.3
 
 **Model ID**: `glm-5.3`  
-**Family**: glm
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $5.0
-
-
-
-
-- **Cached Input**: $1.25
-
-
-- **Cached Output**: $0.5
-
-
-
-
-
-
----
-
-
-### GLM 5.3 Fast
-
-**Model ID**: `glm-5.3-fast`  
 **Family**: glm
 #### Specifications
 
@@ -5330,61 +5275,6 @@ This catalog provides a comprehensive overview of all opencode-zen models availa
 ### Kimi K3.1 Pro
 
 **Model ID**: `kimi-k3.1-pro`  
-**Family**: kimi
-#### Specifications
-
-- **Context Window**: 128,000 tokens
-
-
-- **Max Output Tokens**: 4,096 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $1.0
-
-
-- **Standard Output**: $5.0
-
-
-
-
-- **Cached Input**: $1.25
-
-
-- **Cached Output**: $0.5
-
-
-
-
-
-
----
-
-
-### Kimi K3.1 Pro Fast
-
-**Model ID**: `kimi-k3.1-pro-fast`  
 **Family**: kimi
 #### Specifications
 

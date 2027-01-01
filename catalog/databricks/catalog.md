@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all databricks models availabl
 
 - **Provider**: databricks
 - **Total Models**: 70
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ## Models
 
@@ -3941,7 +3941,7 @@ This catalog provides a comprehensive overview of all databricks models availabl
 **Family**: system.ai.llama-4-maverick
 #### Specifications
 
-- **Context Window**:  tokens
+- **Context Window**: 128,000 tokens
 
 
 - **Max Output Tokens**: 8,192 tokens

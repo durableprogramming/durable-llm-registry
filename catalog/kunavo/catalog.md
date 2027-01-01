@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all kunavo models available th
 ## Overview
 
 - **Provider**: kunavo
-- **Total Models**: 22
-- **Last Updated**: 2026-12-31
+- **Total Models**: 25
+- **Last Updated**: 2027-01-01
 
 ## Models
 
@@ -511,6 +511,56 @@ This catalog provides a comprehensive overview of all kunavo models available th
 ---
 
 
+### Claude Opus 5.6
+
+**Model ID**: `claude-opus-5-6`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $2.8
+
+
+- **Standard Output**: $14
+
+
+
+
+
+
+
+---
+
+
 ### Claude Sonnet 4.6
 
 **Model ID**: `claude-sonnet-4-6`  
@@ -614,6 +664,56 @@ This catalog provides a comprehensive overview of all kunavo models available th
 ### Claude Sonnet 5.5
 
 **Model ID**: `claude-sonnet-5-5`  
+**Family**: anthropic
+#### Specifications
+
+- **Context Window**: 1,000,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text, image
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $1.4
+
+
+- **Standard Output**: $7
+
+
+
+
+
+
+
+---
+
+
+### Claude Sonnet 5.6
+
+**Model ID**: `claude-sonnet-5-6`  
 **Family**: anthropic
 #### Specifications
 
@@ -1101,6 +1201,56 @@ This catalog provides a comprehensive overview of all kunavo models available th
 
 
 - **Standard Output**: $4
+
+
+
+
+
+
+
+---
+
+
+### GPT-6.3 Astra
+
+**Model ID**: `gpt-6-3-astra`  
+**Family**: openai
+#### Specifications
+
+- **Context Window**: 1,050,000 tokens
+
+
+- **Max Output Tokens**: 128,000 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+- Function calling
+
+- Reasoning
+
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $3.2
+
+
+- **Standard Output**: $16
 
 
 
