@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all fireworks-ai models availa
 
 - **Provider**: fireworks-ai
 - **Total Models**: 38
-- **Last Updated**: 2027-01-01
+- **Last Updated**: 2027-01-02
 
 ## Models
 

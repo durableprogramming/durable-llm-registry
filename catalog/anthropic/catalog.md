@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all anthropic models available
 
 - **Provider**: anthropic
 - **Total Models**: 34
-- **Last Updated**: 2027-01-01
+- **Last Updated**: 2027-01-02
 
 ## Models
 

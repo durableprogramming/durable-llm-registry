@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all xai models available throu
 
 - **Provider**: xai
 - **Total Models**: 94
-- **Last Updated**: 2027-01-01
+- **Last Updated**: 2027-01-02
 
 ## Models
 

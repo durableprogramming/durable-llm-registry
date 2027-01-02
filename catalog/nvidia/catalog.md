@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all nvidia models available th
 
 - **Provider**: nvidia
 - **Total Models**: 96
-- **Last Updated**: 2027-01-01
+- **Last Updated**: 2027-01-02
 
 ## Models
 

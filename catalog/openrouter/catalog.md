@@ -7,8 +7,8 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ## Overview
 
 - **Provider**: openrouter
-- **Total Models**: 1213
-- **Last Updated**: 2027-01-01
+- **Total Models**: 1212
+- **Last Updated**: 2027-01-02
 
 ## Models
 
@@ -3825,10 +3825,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.13
+- **Standard Input**: $0.05
 
 
-- **Standard Output**: $0.59
+- **Standard Output**: $0.24
 
 
 
@@ -6067,10 +6067,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.0455
+- **Standard Input**: $0.032878
 
 
-- **Standard Output**: $0.221
+- **Standard Output**: $0.120553
 
 
 
@@ -6199,10 +6199,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.029
+- **Standard Input**: $0.083
 
 
-- **Standard Output**: $0.049
+- **Standard Output**: $0.14
 
 
 
@@ -7542,7 +7542,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 1,048,576 tokens
 
 
-- **Max Output Tokens**: 943,718 tokens
+- **Max Output Tokens**: 524,288 tokens
 
 
 #### Modalities
@@ -15829,10 +15829,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.07
+- **Standard Input**: $0.15
 
 
-- **Standard Output**: $0.28
+- **Standard Output**: $0.6
 
 
 
@@ -18029,10 +18029,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $1.0
+- **Standard Input**: $0.5
 
 
-- **Standard Output**: $5.0
+- **Standard Output**: $2.5
 
 
 
@@ -18382,50 +18382,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Standard Input**: $0.0
-
-
-- **Standard Output**: $0.0
-
-
-
-
-
-
-
----
-
-
-### ScaleDown: Toolcall Fast
-
-**Model ID**: `scaledown/toolcall-fast`  
-**Family**: scaledown
-#### Specifications
-
-- **Context Window**: 100,000 tokens
-
-
-- **Max Output Tokens**: 90,000 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.04
 
 
 - **Standard Output**: $0.0
@@ -19759,6 +19715,50 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ---
 
 
+### Upstage: Solar Mini 4
+
+**Model ID**: `upstage/solar-mini4`  
+**Family**: upstage
+#### Specifications
+
+- **Context Window**: 524,288 tokens
+
+
+- **Max Output Tokens**: 131,072 tokens
+
+
+#### Modalities
+
+
+- **Input**: text
+
+
+- **Output**: text
+
+
+#### Capabilities
+
+
+#### Pricing (per million tokens)
+
+
+##### Text Tokens
+
+
+- **Standard Input**: $0.05
+
+
+- **Standard Output**: $0.2
+
+
+
+
+
+
+
+---
+
+
 ### Upstage: Solar Mini 4.5
 
 **Model ID**: `upstage/solar-mini-4-5`  
@@ -20428,7 +20428,7 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 - **Context Window**: 204,800 tokens
 
 
-- **Max Output Tokens**: 65,535 tokens
+- **Max Output Tokens**: 131,072 tokens
 
 
 #### Modalities
@@ -20449,10 +20449,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $1.95
+- **Standard Input**: $1.19
 
 
-- **Standard Output**: $6.2
+- **Standard Output**: $3.74
 
 
 
@@ -20537,10 +20537,10 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 ##### Text Tokens
 
 
-- **Standard Input**: $0.065
+- **Standard Input**: $0.0845
 
 
-- **Standard Output**: $5.2
+- **Standard Output**: $4.68
 
 
 
@@ -56178,71 +56178,6 @@ This catalog provides a comprehensive overview of all openrouter models availabl
 
 
 - **Cached Output**: $0.049999999999999996
-
-
-
-
-
-
----
-
-
-### upstage/solar-mini4
-
-**Model ID**: `upstage/solar-mini4`  
-**Family**: upstage/solar-mini4
-#### Specifications
-
-- **Context Window**: 524,288 tokens
-
-
-- **Max Output Tokens**: 131,072 tokens
-
-
-#### Modalities
-
-
-- **Input**: text
-
-
-- **Output**: text
-
-
-#### Capabilities
-
-
-- Function calling
-
-- Json output
-
-- Parallel function calling
-
-- Prompt caching
-
-- Structured output
-
-- System messages
-
-- Tool choice
-
-
-
-#### Pricing (per million tokens)
-
-
-##### Text Tokens
-
-
-- **Standard Input**: $0.049999999999999996
-
-
-- **Standard Output**: $0.19999999999999998
-
-
-
-
-
-- **Cached Output**: $0.005
 
 
 

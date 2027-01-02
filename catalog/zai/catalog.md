@@ -8,7 +8,7 @@ This catalog provides a comprehensive overview of all zai models available throu
 
 - **Provider**: zai
 - **Total Models**: 14
-- **Last Updated**: 2027-01-01
+- **Last Updated**: 2027-01-02
 
 ## Models
 
